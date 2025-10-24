@@ -16,12 +16,19 @@ const About = () => {
   )
 }
 
+const Profile = () => {
+  return (
+    <h1>Profile</h1>
+  )
+}
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
+        <Route path="/about/profile" element={<Profile />} />
       </Routes>
     </BrowserRouter>
   </StrictMode>
